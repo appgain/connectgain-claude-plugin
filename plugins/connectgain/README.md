@@ -5,7 +5,7 @@ tasks, bulk-import leads, and message customers on WhatsApp, Messenger,
 Instagram, Telegram, TikTok and SMS — in plain language.
 
 The plugin bundles the ConnectGain MCP server
-([`@appgain/connectgain-mcp-server`](https://www.npmjs.com/package/@appgain/connectgain-mcp-server), run through `npx`), a skill that teaches
+([`@appgain.io/connectgain-mcp-server`](https://www.npmjs.com/package/@appgain.io/connectgain-mcp-server), run through `npx`), a skill that teaches
 Claude the tools and the safety rules, and a few slash commands.
 
 ## Install

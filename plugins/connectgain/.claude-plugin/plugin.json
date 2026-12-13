@@ -22,7 +22,7 @@
   "mcpServers": {
     "connectgain": {
       "command": "npx",
-      "args": ["-y", "@appgain/connectgain-mcp-server"],
+      "args": ["-y", "@appgain.io/connectgain-mcp-server"],
       "env": {
         "CONNECTGAIN_API_KEY": "${user_config.api_key}"
       }
