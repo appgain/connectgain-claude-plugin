@@ -60,6 +60,11 @@ this week?", "create a follow-up task for Noor tomorrow") and the
 - Messages are delivered for real and cannot be unsent.
 - Revoke access any time by deleting the key in ConnectGain.
 
+## Privacy and terms
+
+- [ConnectGain Privacy Policy](https://docs.connectgain.cloud/privacy.html)
+- [Appgain Terms of Service](https://www.appgain.io/tos), which cover ConnectGain as an Appgain brand
+
 ## Developing
 
 The source of truth is `plugins/connectgain/` in the ConnectGain monorepo; the
