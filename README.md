@@ -49,8 +49,10 @@ this week?", "create a follow-up task for Noor tomorrow") and the
 ## Developing
 
 The source of truth is `plugins/connectgain/` in the ConnectGain monorepo; the
-public repo `appgain/connectgain-claude-plugin` is the customer-facing copy.
-Copy changes across when you release.
+public repo `appgain/connectgain-claude-plugin` is the customer-facing copy,
+updated automatically when a change is merged. Do not edit the public repo by
+hand. Bump `version` in `.claude-plugin/plugin.json` when the plugin changes,
+so installed copies pick it up.
 
 Validate after any change:
 
