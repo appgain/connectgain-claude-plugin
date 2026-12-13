@@ -1,0 +1,31 @@
+{
+  "name": "connectgain",
+  "displayName": "ConnectGain",
+  "version": "0.1.0",
+  "description": "Work with your ConnectGain CRM from Claude: search contacts, manage deals and tasks, bulk-import leads, and message customers on WhatsApp, Messenger, Instagram, Telegram, TikTok and SMS.",
+  "license": "MIT",
+  "author": {
+    "name": "Appgain",
+    "url": "https://dashboard.connectgain.cloud"
+  },
+  "homepage": "https://dashboard.connectgain.cloud",
+  "keywords": ["connectgain", "crm", "whatsapp", "sales", "mcp"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "ConnectGain API key",
+      "description": "Your cg_-prefixed organization API key. Create one in ConnectGain under Settings → API Keys (it is shown only once). Stored in your system's secure storage.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "connectgain": {
+      "command": "npx",
+      "args": ["-y", "@appgain/connectgain-mcp-server"],
+      "env": {
+        "CONNECTGAIN_API_KEY": "${user_config.api_key}"
+      }
+    }
+  }
+}
