@@ -24,6 +24,20 @@ Configure.
 
 Then run `/connectgain:setup` to check the connection.
 
+## What the plugin runs and where your data goes
+
+- It starts one local program with `npx`: the npm package
+  [`@appgain.io/connectgain-mcp-server`](https://www.npmjs.com/package/@appgain.io/connectgain-mcp-server),
+  at the exact version named in `.claude-plugin/plugin.json`. `npx` downloads it
+  from the public npm registry.
+- That program sends your API key and the requests Claude makes (searches,
+  record changes, messages to send) over HTTPS to the ConnectGain API at
+  `txpaxbxhnvnhsjwwaeoy.supabase.co`, which is hosted on Supabase. The records
+  it returns become part of your Claude conversation.
+- It sends nothing anywhere else and has no hooks.
+- The ConnectGain tools need a local program that asks for your API key, so they
+  work in Claude Code. They do not load in Claude on the web.
+
 ## Commands
 
 | Command | What it does |
@@ -53,6 +67,8 @@ public repo `appgain/connectgain-claude-plugin` is the customer-facing copy,
 updated automatically when a change is merged. Do not edit the public repo by
 hand. Bump `version` in `.claude-plugin/plugin.json` when the plugin changes,
 so installed copies pick it up.
+The plugin pins the MCP server to an exact version: when you release a new
+server version, update the pin in `plugin.json` in the same pull request.
 
 Validate after any change:
 
