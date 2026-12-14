@@ -62,7 +62,7 @@ this week?", "create a follow-up task for Noor tomorrow") and the
 
 ## Privacy and terms
 
-- [ConnectGain Privacy Policy](https://docs.connectgain.cloud/privacy.html)
+- [ConnectGain Privacy Policy](https://docs.connectgain.cloud/privacy/)
 - [Appgain Terms of Service](https://www.appgain.io/tos), which cover ConnectGain as an Appgain brand
 
 ## Developing
