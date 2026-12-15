@@ -1,7 +1,7 @@
 {
   "name": "connectgain",
   "displayName": "ConnectGain",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Work with your ConnectGain CRM from Claude: search contacts, manage deals and tasks, bulk-import leads, and message customers on WhatsApp, Messenger, Instagram, Telegram, TikTok and SMS.",
   "license": "MIT",
   "author": {
@@ -22,7 +22,7 @@
   "mcpServers": {
     "connectgain": {
       "command": "npx",
-      "args": ["-y", "@appgain.io/connectgain-mcp-server@0.1.0"],
+      "args": ["-y", "@appgain.io/connectgain-mcp-server@0.2.0"],
       "env": {
         "CONNECTGAIN_API_KEY": "${user_config.api_key}"
       }
